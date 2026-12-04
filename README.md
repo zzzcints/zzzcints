@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there!
 
-<!--
-**zzzcints/zzzcints** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Computer Engineering student at the Federal University of Ceará (UFC) — Quixadá Campus**.
 
-Here are some ideas to get you started:
+I'm interested in technology and software development, especially in the following areas:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Low-level and high-level programming
+- Computer Architecture and Embedded Systems
+- Machine Learning
+- Computer Vision
+- Software Development
+
+## About me
+
+I enjoy exploring different areas of computing, developing hands-on projects, and learning new technologies. This profile showcases some of my academic projects, personal studies, and experiments.
+
